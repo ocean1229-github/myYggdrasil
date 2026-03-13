@@ -5,3 +5,7 @@ dist/
 *.log
 api/uploads/
 .omc/
+.vercel
+.next/
+.env.local
+automation-project-manager/
